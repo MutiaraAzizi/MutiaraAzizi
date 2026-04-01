@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman 2</title>
+</head>
+<body>
+    <form action="" method="post">
+        <legend>Formulir Pemesanan Kendaraan</legend>
+        <label for="Nama ">Nama pengguna :</label><br>
+        <input type="text" required id="nama"><br><br>
+        <label for="Alamat">Alamat Pemesanan :</label><br>
+        <textarea name="alamat" id="alamat" required></textarea><br><br>
+        <label for="telepon">Nomor Telepon:</label><br>
+        <input type="tel" id="telepon" name="telepon" required><br><br>
+        <label for="tgl_sewa">Tanggal Sewa:</label><br>
+        <input type="date" id="tgl_sewa" name="tgl_sewa" required><br><br>
+        <label for="tgl_kembali">Tanggal Pengembalian:</label><br>
+        <input type="date" id="tgl_kembali" name="tgl_kembali" required><br><br>
+        <label for="jenis">Jenis Kendaraan:</label><br>
+        <select id="jenis" name="jenis">
+            <option value="">-- Pilih --</option>
+            <option value="mobil">Mobil</option>
+            <option value="motor">Motor</option>
+        </select><br><br>
+        <label for="model">Model Kendaraan:</label><br>
+        <input type="text" id="model" name="model"><br><br>
+        <label for="plat">Nomor Plat Kendaraan (Opsional):</label><br>
+        <input type="text" id="plat" name="plat"><br><br>
+        <label>Asuransi Tambahan:</label><br>
+        <input type="radio" name="asuransi" value="ya"> Ya
+        <input type="radio" name="asuransi" value="tidak"> Tidak<br><br>
+        <label for="catatan">Catatan Khusus:</label><br>
+        <textarea id="catatan" name="catatan"></textarea><br>
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
